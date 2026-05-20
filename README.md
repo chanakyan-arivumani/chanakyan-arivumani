@@ -25,6 +25,6 @@ open source projects I am passionate about. Pinned repos below 👇
 
 ## 📫 Get in touch
 - 📧 [chanakyan.arivumani@gmail.com](mailto:chanakyan.arivumani@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/chanakyan-arivumani/)
+- 💼 [LinkedIn](https://linkedin.com/in/chanakyan-arivumani)
 - 📄 [Resume](https://github.com/user-attachments/files/28052159/Chanakyan.Resume.pdf)
 ---
