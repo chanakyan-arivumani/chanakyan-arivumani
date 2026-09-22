@@ -28,3 +28,4 @@ open source projects I am passionate about. Pinned repos below 👇
 - 💼 [LinkedIn](https://linkedin.com/in/chanakyan-arivumani)
 - 📄 [Resume](https://github.com/user-attachments/files/28052159/Chanakyan.Resume.pdf)
 ---
+![](https://komarev.com/ghpvc/?username=chanakyan-arivumani&color=green&style=flat)
